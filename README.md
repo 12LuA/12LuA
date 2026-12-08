@@ -45,12 +45,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 3 hrs 25 mins
+Total Time: 2 hrs 2 mins
 
-Python   2 hrs 20 mins         █████████████████░░░░░░░░   68.43 %
-CSV      1 hr                  ███████▒░░░░░░░░░░░░░░░░░   29.60 %
-TOML     3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
-Text     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
+Python   1 hr 1 min            ████████████▓░░░░░░░░░░░░   50.34 %
+CSV      1 hr                  ████████████▒░░░░░░░░░░░░   49.59 %
+Text     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
