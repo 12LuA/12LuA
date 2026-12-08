@@ -45,11 +45,9 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 2 hrs 2 mins
+Total Time: 2 mins
 
-Python   1 hr 1 min            ████████████▓░░░░░░░░░░░░   50.34 %
-CSV      1 hr                  ████████████▒░░░░░░░░░░░░   49.59 %
-Text     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
+JSON   2 mins                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
