@@ -45,11 +45,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 2 hrs 40 mins
+Total Time: 11 hrs 26 mins
 
-Python   1 hr 51 mins          █████████████████▒░░░░░░░   69.58 %
-Bash     27 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.06 %
-JSON     21 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.37 %
+Python     8 hrs 28 mins         ██████████████████▒░░░░░░   73.52 %
+Markdown   1 hr 46 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.36 %
+Bash       30 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 %
+JSON       25 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 %
+YAML       15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.30 %
 ```
 
 <!--END_SECTION:waka-->
